@@ -13,7 +13,7 @@ Aqui você encontrará:
 * **Materiais de Aula:** Slides, PDFs e anotações relevantes.
 * **Exercícios:** Listas de exercícios e códigos para prática.
 * **Exemplos:** Códigos de demonstração e exemplos práticos dos conceitos.
-
+* **Desafios:** São os exercícios relacionados da disciplina como também projetos; ambos estão na branch `desafios`
 ### Projeto de Conclusão
 
 Ao longo do semestre, aplicaremos os conceitos aprendidos no desenvolvimento de um **projeto prático**. Este projeto é o trabalho de conclusão da disciplina e deve demonstrar o domínio dos fundamentos da lógica de programação.
